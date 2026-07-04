@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📚 Student Productivity Dashboard</h1>
+
+  <!-- TO-DO -->
+  <section>
+    <h2>To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- NOTES -->
+  <section>
+    <h2>Notes</h2>
+    <input type="text" id="noteTitle" placeholder="Title">
+    <textarea id="noteContent" placeholder="Write note..."></textarea>
+    <button onclick="addNote()">Save Note</button>
+    <input type="text" id="searchNote" placeholder="Search notes..." onkeyup="searchNotes()">
+    <div id="notesContainer"></div>
+  </section>
+
+  <!-- QUOTE -->
+  <section>
+    <h2>Motivation</h2>
+    <p id="quote"></p>
+    <button onclick="generateQuote()">New Quote</button>
+  </section>
+
+  <!-- DARK MODE -->
+  <button onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
